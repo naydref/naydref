@@ -14,7 +14,7 @@ engine, player profiles, social memory, leagues and runtime telemetry.
 
 [View the public case study](https://github.com/naydref/oxypoker-showcase)
 
-### Erdya
+### [Erdya](https://github.com/naydref/erdya-showcase)
 Translation workflow application built with Python and Flask.
 
 - TXT, Markdown and PDF ingestion
@@ -24,6 +24,8 @@ Translation workflow application built with Python and Flask.
 - CSRF-protected local web interface
 - 214 automated tests plus 9 subprocess tests
 - designed and delivered over two intensive development days
+
+[View the public case study](https://github.com/naydref/erdya-showcase)
 
 ### Las Detox
 Unity management simulation based on the daily operation of a treatment facility.
