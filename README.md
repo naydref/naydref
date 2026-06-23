@@ -8,6 +8,12 @@ technical planning, AI coding agents, testing and controlled Git workflows.
 
 ## Selected projects
 
+### [OXY Poker](https://github.com/naydref/oxypoker-showcase)
+Persistent multi-agent poker simulation with a Flask API, deterministic game
+engine, player profiles, social memory, leagues and runtime telemetry.
+
+[View the public case study](https://github.com/naydref/oxypoker-showcase)
+
 ### Erdya
 Translation workflow application built with Python and Flask.
 
@@ -27,10 +33,6 @@ Unity management simulation based on the daily operation of a treatment facility
 - medication and coffee service queues
 - staff duties, patient state and interactive UI
 - developed through 19 verified prototype checkpoints
-
-### OXY Poker
-Persistent multi-agent poker simulation with a Flask API, deterministic game
-engine, player profiles, social memory, leagues and runtime telemetry.
 
 ### Neuro Core
 Modular cognitive ingestion and context system for persistent LLM-assisted
