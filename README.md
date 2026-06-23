@@ -38,9 +38,11 @@ Unity management simulation based on the daily operation of a treatment facility
 
 [View the public case study](https://github.com/naydref/las-detox-showcase)
 
-### Neuro Core
+### [Neuro Core](https://github.com/naydref/neuro-core-showcase)
 Modular cognitive ingestion and context system for persistent LLM-assisted
 workflows, local models and structured operational memory.
+
+[View the public case study](https://github.com/naydref/neuro-core-showcase)
 
 ## Technologies
 
