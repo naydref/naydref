@@ -27,7 +27,7 @@ Translation workflow application built with Python and Flask.
 
 [View the public case study](https://github.com/naydref/erdya-showcase)
 
-### Las Detox
+### [Las Detox](https://github.com/naydref/las-detox-showcase)
 Unity management simulation based on the daily operation of a treatment facility.
 
 - schedule-driven patient behaviour
@@ -35,6 +35,8 @@ Unity management simulation based on the daily operation of a treatment facility
 - medication and coffee service queues
 - staff duties, patient state and interactive UI
 - developed through 19 verified prototype checkpoints
+
+[View the public case study](https://github.com/naydref/las-detox-showcase)
 
 ### Neuro Core
 Modular cognitive ingestion and context system for persistent LLM-assisted
